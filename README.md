@@ -2,6 +2,9 @@
 
 A beginner-friendly Streamlit dashboard that explores student study and attendance patterns and predicts a sample final score using a Random Forest regression model.
 
+## Live Demo
+Try the deployed app: https://student-performance-ml-4jz8xvtvqwcxxn2ghwwsxe.streamlit.app/
+
 ## Features
 - View and explore a sample student dataset
 - Visualize study hours and attendance against final scores
